@@ -1,7 +1,8 @@
+/* ---------------- Global Styles ---------------- */
 * {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 body {
@@ -17,7 +18,7 @@ body {
   padding: 0 20px;
 }
 
-/* Nav  */
+/* ---------------- Navbar ---------------- */
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -99,7 +100,7 @@ body {
   color: #3c3c3c;
 }
 
-/* Banner  */
+/* ---------------- Banner ---------------- */
 .banner {
   display: flex;
   align-items: center;
@@ -149,7 +150,7 @@ body {
   max-width: 100%;
 }
 
-/*  Buttons  */
+/* ---------------- Buttons ---------------- */
 .btn {
   display: inline-block;
   padding: 12px 25px;
@@ -168,7 +169,7 @@ body {
   transform: translateY(-2px);
 }
 
-/* Products */
+/* ---------------- Products ---------------- */
 .section {
   padding: 60px 0;
 }
@@ -227,11 +228,100 @@ body {
   font-weight: 600;
 }
 
-/* Footer */
+/* ---------------- Footer ---------------- */
+.footer-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
 
+.footer-left-section {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
 
+.footer-text-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  box-shadow: 0px 0px 10px #ebebeb;
+  border-radius: 20px;
+}
 
+.footer-text-box img {
+  max-height: 82px;
+}
 
+.text-box h3 {
+  margin-bottom: 10px;
+  font-size: 22px;
+}
 
+.footer-right-section img {
+  max-width: 500px;
+}
 
+/* ---------------- Responsive ---------------- */
+@media (max-width: 992px) {
+  #genz-text,
+  #winter-text {
+    font-size: 48px;
+  }
+}
 
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    background: #fffbf0;
+    padding: 20px 0;
+    text-align: center;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .banner-img img {
+    max-width: 80%;
+    margin-top: 20px;
+  }
+
+  .category-title {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 600px) {
+  #genz-text,
+  #winter-text {
+    font-size: 36px;
+  }
+
+  .footer-text-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .btn {
+    font-size: 0.9rem;
+    padding: 10px 20px;
+  }
+}
