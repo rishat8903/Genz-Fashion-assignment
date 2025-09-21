@@ -1,11 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Genz Fashion</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GenZ Fashion</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link
+    rel="stylesheet"
+    href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+    crossorigin="anonymous"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;500;700&family=Roboto:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
 </head>
 <body>
-    <h1>Genz Fashion page</h1>
+  <header>
+    <div class="container">
+      <!-- Navbar -->
+      <nav class="navbar">
+        <div class="brand">
+          <a class="logo" href="#">
+            <img src="./icons/logo_icon.png" alt="GenZ Fashion Logo" />
+          </a>
+          <h1 class="brand-name"><span>GenZ</span> Fashion</h1>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="menu-icon">
+          <i class="fas fa-bars"></i>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Banner -->
+    <section class="banner container">
+      <div class="banner-text">
+        <h1>
+          <span id="genz-text">Be the GenZ</span><br />
+          <span id="winter-text">of Winter Fashion</span>
+        </h1>
+        <p>
+          Discover the latest winter collection with bold designs and cozy styles to keep you stylish and warm all season.
+        </p>
+        <button class="btn" aria-label="Buy Now">
+          <i class="fas fa-shopping-cart"></i> Shop Now
+        </button>
+      </div>
+
+      <div class="banner-img">
+        <img src="./images/model.png" alt="Winter Fashion Model" />
+      </div>
+    </section>
+  </header>
+  
 </body>
 </html>

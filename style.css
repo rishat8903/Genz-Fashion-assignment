@@ -3,3 +3,148 @@
   margin: 0;
   padding: 0;
 }
+
+body {
+  line-height: 1.6;
+  color: #333;
+  background: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Nav  */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  background: #fffbf0;
+  position: relative;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.brand-name {
+  font-family: "Bebas Neue", cursive;
+  font-size: 24px;
+  color: #3c3c3c;
+}
+
+.brand-name span {
+  color: #a4bc46;
+  font-family: "Roboto", sans-serif;
+  font-size: 25px;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #3c3c3c;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: #85a019;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #85a019;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Mobile Menu Icon */
+.menu-icon {
+  display: none;
+  cursor: pointer;
+}
+
+.menu-icon i {
+  font-size: 28px;
+  color: #3c3c3c;
+}
+
+/* Banner  */
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 0;
+  flex-wrap: wrap;
+  background: #fffbf0;
+}
+
+.banner-text {
+  flex: 1;
+  padding: 20px;
+}
+
+.banner-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+#genz-text,
+#winter-text {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 64px;
+  line-height: 1.1;
+}
+
+#genz-text {
+  color: #fabe4c;
+}
+#winter-text {
+  color: #363958;
+}
+
+.banner-text p {
+  margin-bottom: 20px;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  color: #3e3e3e;
+}
+
+.banner-img {
+  flex: 1;
+  text-align: center;
+}
+
+.banner-img img {
+  max-width: 100%;
+}
